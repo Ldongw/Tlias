@@ -1,0 +1,868 @@
+2025-07-23 22:00:08.406 [main] INFO  don.TliasManagerApplication - Starting TliasManagerApplication using Java 23.0.2 with PID 21500 (C:\Users\A\IdeaProjects\WEB\TliasManager\target\classes started by A in C:\Users\A\IdeaProjects\WEB)
+2025-07-23 22:00:08.407 [main] DEBUG don.TliasManagerApplication - Running with Spring Boot v3.4.7, Spring v6.2.8
+2025-07-23 22:00:08.408 [main] INFO  don.TliasManagerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-23 22:00:09.835 [main] INFO  don.TliasManagerApplication - Started TliasManagerApplication in 1.829 seconds (process running for 2.683)
+2025-07-23 22:00:14.666 [http-nio-8080-exec-1] INFO  don.controller.EmpController - 修改员工：Emp(id=54, username=New, password=null, name=新增测试, gender=1, phone=null, job=1, salary=null, image=https://java-web-tlias-bucket.oss-cn-beijing.aliyuncs.com/2025/07/1753275884305-4209.jpg, entrydate=2025-07-13, deptId=1, createTime=2025-07-23T21:04:50, updateTime=2025-07-23T21:45:30, deptName=null, emprList=[])
+2025-07-23 22:00:14.675 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.update]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 22:00:14.976 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@774559944 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] for JDBC transaction
+2025-07-23 22:00:14.978 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@774559944 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] to manual commit
+2025-07-23 22:00:15.042 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 22:00:15.043 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@774559944 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0]
+2025-07-23 22:00:15.045 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@774559944 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] after transaction
+2025-07-23 22:00:15.086 [http-nio-8080-exec-4] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=1, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:00:17.433 [http-nio-8080-exec-8] INFO  don.controller.EmpController - 根据ID查询员工信息：54
+2025-07-23 22:00:26.392 [http-nio-8080-exec-9] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=2, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:00:28.852 [http-nio-8080-exec-5] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=1, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:00:30.017 [http-nio-8080-exec-6] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=2, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:00:31.353 [http-nio-8080-exec-3] INFO  don.controller.EmpController - 根据ID查询员工信息：5
+2025-07-23 22:00:34.685 [http-nio-8080-exec-2] INFO  don.controller.EmpController - 修改员工：Emp(id=5, username=test005, password=123456, name=孙七, gender=2, phone=13900001115, job=3, salary=9000, image=image5.jpg, entrydate=2023-02-28, deptId=5, createTime=2025-07-20T22:47:05, updateTime=2025-07-20T22:47:05, deptName=null, emprList=[])
+2025-07-23 22:00:34.685 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.update]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 22:00:34.686 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@260489648 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] for JDBC transaction
+2025-07-23 22:00:34.686 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@260489648 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] to manual commit
+2025-07-23 22:00:34.706 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 22:00:34.706 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@260489648 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0]
+2025-07-23 22:00:34.709 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@260489648 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] after transaction
+2025-07-23 22:00:34.804 [http-nio-8080-exec-10] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=2, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:00:37.133 [http-nio-8080-exec-7] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=3, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:00:38.565 [http-nio-8080-exec-1] INFO  don.controller.EmpController - 根据ID查询员工信息：15
+2025-07-23 22:00:43.193 [http-nio-8080-exec-4] INFO  don.controller.EmpController - 修改员工：Emp(id=15, username=test015, password=123456, name=陈十七, gender=2, phone=13900001125, job=2, salary=9800, image=image15.jpg, entrydate=2021-11-11, deptId=3, createTime=2025-07-20T22:47:05, updateTime=2025-07-20T22:47:05, deptName=null, emprList=[])
+2025-07-23 22:00:43.193 [http-nio-8080-exec-4] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.update]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 22:00:43.194 [http-nio-8080-exec-4] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@466280967 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] for JDBC transaction
+2025-07-23 22:00:43.194 [http-nio-8080-exec-4] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@466280967 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] to manual commit
+2025-07-23 22:00:43.200 [http-nio-8080-exec-4] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 22:00:43.200 [http-nio-8080-exec-4] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@466280967 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0]
+2025-07-23 22:00:43.203 [http-nio-8080-exec-4] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@466280967 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] after transaction
+2025-07-23 22:00:43.239 [http-nio-8080-exec-8] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=3, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:00:44.255 [http-nio-8080-exec-9] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=4, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:00:45.589 [http-nio-8080-exec-5] INFO  don.controller.EmpController - 根据ID查询员工信息：20
+2025-07-23 22:00:48.251 [http-nio-8080-exec-6] INFO  don.controller.EmpController - 修改员工：Emp(id=20, username=test020, password=123456, name=郑二二, gender=1, phone=13900001130, job=1, salary=9100, image=image20.jpg, entrydate=2022-05-05, deptId=2, createTime=2025-07-20T22:47:05, updateTime=2025-07-20T22:47:05, deptName=null, emprList=[])
+2025-07-23 22:00:48.252 [http-nio-8080-exec-6] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.update]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 22:00:48.252 [http-nio-8080-exec-6] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@575225594 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] for JDBC transaction
+2025-07-23 22:00:48.252 [http-nio-8080-exec-6] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@575225594 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] to manual commit
+2025-07-23 22:00:48.259 [http-nio-8080-exec-6] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 22:00:48.259 [http-nio-8080-exec-6] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@575225594 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0]
+2025-07-23 22:00:48.262 [http-nio-8080-exec-6] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@575225594 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] after transaction
+2025-07-23 22:00:48.352 [http-nio-8080-exec-3] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=4, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:00:49.223 [http-nio-8080-exec-2] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=5, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:00:50.197 [http-nio-8080-exec-10] INFO  don.controller.EmpController - 根据ID查询员工信息：25
+2025-07-23 22:00:53.695 [http-nio-8080-exec-7] INFO  don.controller.EmpController - 修改员工：Emp(id=25, username=test025, password=123456, name=赵二七, gender=2, phone=13900001135, job=3, salary=9300, image=image25.jpg, entrydate=2023-12-12, deptId=1, createTime=2025-07-20T22:47:05, updateTime=2025-07-20T22:47:05, deptName=null, emprList=[])
+2025-07-23 22:00:53.696 [http-nio-8080-exec-7] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.update]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 22:00:53.696 [http-nio-8080-exec-7] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@2029369389 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] for JDBC transaction
+2025-07-23 22:00:53.696 [http-nio-8080-exec-7] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@2029369389 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] to manual commit
+2025-07-23 22:00:53.703 [http-nio-8080-exec-7] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 22:00:53.703 [http-nio-8080-exec-7] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@2029369389 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0]
+2025-07-23 22:00:53.706 [http-nio-8080-exec-7] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@2029369389 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] after transaction
+2025-07-23 22:00:53.797 [http-nio-8080-exec-1] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=5, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:00:54.980 [http-nio-8080-exec-4] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=6, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:00:56.372 [http-nio-8080-exec-8] INFO  don.controller.EmpController - 根据ID查询员工信息：30
+2025-07-23 22:00:59.159 [http-nio-8080-exec-9] INFO  don.controller.EmpController - 修改员工：Emp(id=30, username=test030, password=123456, name=周三二, gender=1, phone=13900001140, job=2, salary=9600, image=image30.jpg, entrydate=2020-06-06, deptId=6, createTime=2025-07-20T22:47:05, updateTime=2025-07-20T22:47:05, deptName=null, emprList=[])
+2025-07-23 22:00:59.160 [http-nio-8080-exec-9] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.update]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 22:00:59.160 [http-nio-8080-exec-9] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@852219978 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] for JDBC transaction
+2025-07-23 22:00:59.160 [http-nio-8080-exec-9] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@852219978 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] to manual commit
+2025-07-23 22:00:59.167 [http-nio-8080-exec-9] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 22:00:59.167 [http-nio-8080-exec-9] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@852219978 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0]
+2025-07-23 22:00:59.169 [http-nio-8080-exec-9] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@852219978 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] after transaction
+2025-07-23 22:00:59.183 [http-nio-8080-exec-5] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=6, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:01:00.383 [http-nio-8080-exec-6] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=8, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:01:02.518 [http-nio-8080-exec-3] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=7, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:01:03.942 [http-nio-8080-exec-2] INFO  don.controller.EmpController - 根据ID查询员工信息：35
+2025-07-23 22:01:06.582 [http-nio-8080-exec-10] INFO  don.controller.EmpController - 修改员工：Emp(id=35, username=test035, password=123456, name=李三七, gender=2, phone=13900001145, job=3, salary=9900, image=image35.jpg, entrydate=2021-08-08, deptId=5, createTime=2025-07-20T22:47:05, updateTime=2025-07-20T22:47:05, deptName=null, emprList=[])
+2025-07-23 22:01:06.582 [http-nio-8080-exec-10] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.update]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 22:01:06.582 [http-nio-8080-exec-10] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@1962419477 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] for JDBC transaction
+2025-07-23 22:01:06.582 [http-nio-8080-exec-10] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@1962419477 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] to manual commit
+2025-07-23 22:01:06.587 [http-nio-8080-exec-10] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 22:01:06.588 [http-nio-8080-exec-10] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@1962419477 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0]
+2025-07-23 22:01:06.590 [http-nio-8080-exec-10] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@1962419477 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] after transaction
+2025-07-23 22:01:06.645 [http-nio-8080-exec-7] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=7, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:01:07.628 [http-nio-8080-exec-1] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=1, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:01:12.083 [http-nio-8080-exec-4] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=2, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:01:13.489 [http-nio-8080-exec-8] INFO  don.controller.EmpController - 根据ID查询员工信息：54
+2025-07-23 22:01:14.487 [http-nio-8080-exec-9] INFO  don.controller.EmpController - 修改员工：Emp(id=54, username=New, password=null, name=新增测试, gender=1, phone=null, job=1, salary=null, image=https://java-web-tlias-bucket.oss-cn-beijing.aliyuncs.com/2025/07/1753275884305-4209.jpg, entrydate=2025-07-13, deptId=1, createTime=2025-07-23T21:04:50, updateTime=2025-07-23T22:00:15, deptName=null, emprList=[])
+2025-07-23 22:01:14.487 [http-nio-8080-exec-9] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.update]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 22:01:14.488 [http-nio-8080-exec-9] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@1875546867 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] for JDBC transaction
+2025-07-23 22:01:14.488 [http-nio-8080-exec-9] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@1875546867 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] to manual commit
+2025-07-23 22:01:14.495 [http-nio-8080-exec-9] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 22:01:14.495 [http-nio-8080-exec-9] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@1875546867 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0]
+2025-07-23 22:01:14.498 [http-nio-8080-exec-9] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@1875546867 wrapping com.mysql.cj.jdbc.ConnectionImpl@10db57f0] after transaction
+2025-07-23 22:01:14.680 [http-nio-8080-exec-5] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=2, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:01:15.868 [http-nio-8080-exec-6] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=1, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:07:47.566 [main] INFO  don.TliasManagerApplication - Starting TliasManagerApplication using Java 23.0.2 with PID 55848 (C:\Users\A\IdeaProjects\WEB\TliasManager\target\classes started by A in C:\Users\A\IdeaProjects\WEB)
+2025-07-23 22:07:47.568 [main] DEBUG don.TliasManagerApplication - Running with Spring Boot v3.4.7, Spring v6.2.8
+2025-07-23 22:07:47.568 [main] INFO  don.TliasManagerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-23 22:07:49.554 [main] INFO  don.TliasManagerApplication - Started TliasManagerApplication in 2.491 seconds (process running for 3.856)
+2025-07-23 22:07:53.281 [http-nio-8080-exec-1] INFO  don.controller.EmpController - 根据ID查询员工信息：54
+2025-07-23 22:08:01.466 [http-nio-8080-exec-2] INFO  don.controller.EmpController - 修改员工：Emp(id=54, username=New, password=null, name=新增测试, gender=1, phone=null, job=1, salary=null, image=https://java-web-tlias-bucket.oss-cn-beijing.aliyuncs.com/2025/07/1753275884305-4209.jpg, entrydate=2025-07-06, deptId=1, createTime=2025-07-23T21:04:50, updateTime=2025-07-23T22:01:14, deptName=null, emprList=[])
+2025-07-23 22:08:01.480 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.update]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 22:08:01.482 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@1249407454 wrapping com.mysql.cj.jdbc.ConnectionImpl@4aba7ebb] for JDBC transaction
+2025-07-23 22:08:01.485 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@1249407454 wrapping com.mysql.cj.jdbc.ConnectionImpl@4aba7ebb] to manual commit
+2025-07-23 22:08:01.514 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction rollback
+2025-07-23 22:08:01.515 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Rolling back JDBC transaction on Connection [HikariProxyConnection@1249407454 wrapping com.mysql.cj.jdbc.ConnectionImpl@4aba7ebb]
+2025-07-23 22:08:01.516 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@1249407454 wrapping com.mysql.cj.jdbc.ConnectionImpl@4aba7ebb] after transaction
+2025-07-23 22:08:01.522 [http-nio-8080-exec-2] ERROR o.a.c.c.C.[.[.[.[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.mybatis.spring.MyBatisSystemException: 
+### Error updating database.  Cause: org.apache.ibatis.reflection.ReflectionException: There is no getter for property named 'uername' in 'class don.pojo.Emp'
+### The error may exist in don/mapper/EmpMapper.xml
+### The error may involve don.mapper.EmpMapper.updateById
+### The error occurred while executing an update
+### Cause: org.apache.ibatis.reflection.ReflectionException: There is no getter for property named 'uername' in 'class don.pojo.Emp'] with root cause
+org.apache.ibatis.reflection.ReflectionException: There is no getter for property named 'uername' in 'class don.pojo.Emp'
+	at org.apache.ibatis.reflection.Reflector.getGetInvoker(Reflector.java:385)
+	at org.apache.ibatis.reflection.MetaClass.getGetInvoker(MetaClass.java:160)
+	at org.apache.ibatis.reflection.wrapper.BeanWrapper.getBeanProperty(BeanWrapper.java:156)
+	at org.apache.ibatis.reflection.wrapper.BeanWrapper.get(BeanWrapper.java:50)
+	at org.apache.ibatis.reflection.MetaObject.getValue(MetaObject.java:115)
+	at org.apache.ibatis.scripting.xmltags.DynamicContext$ContextMap.get(DynamicContext.java:102)
+	at org.apache.ibatis.scripting.xmltags.DynamicContext$ContextAccessor.getProperty(DynamicContext.java:112)
+	at org.apache.ibatis.ognl.OgnlRuntime.getProperty(OgnlRuntime.java:2352)
+	at org.apache.ibatis.ognl.ASTProperty.getValueBody(ASTProperty.java:95)
+	at org.apache.ibatis.ognl.SimpleNode.evaluateGetValueBody(SimpleNode.java:171)
+	at org.apache.ibatis.ognl.SimpleNode.getValue(SimpleNode.java:206)
+	at org.apache.ibatis.ognl.ASTNotEq.getValueBody(ASTNotEq.java:34)
+	at org.apache.ibatis.ognl.SimpleNode.evaluateGetValueBody(SimpleNode.java:171)
+	at org.apache.ibatis.ognl.SimpleNode.getValue(SimpleNode.java:206)
+	at org.apache.ibatis.ognl.ASTAnd.getValueBody(ASTAnd.java:45)
+	at org.apache.ibatis.ognl.SimpleNode.evaluateGetValueBody(SimpleNode.java:171)
+	at org.apache.ibatis.ognl.SimpleNode.getValue(SimpleNode.java:206)
+	at org.apache.ibatis.ognl.Ognl.getValue(Ognl.java:408)
+	at org.apache.ibatis.ognl.Ognl.getValue(Ognl.java:383)
+	at org.apache.ibatis.scripting.xmltags.OgnlCache.getValue(OgnlCache.java:47)
+	at org.apache.ibatis.scripting.xmltags.ExpressionEvaluator.evaluateBoolean(ExpressionEvaluator.java:32)
+	at org.apache.ibatis.scripting.xmltags.IfSqlNode.apply(IfSqlNode.java:34)
+	at org.apache.ibatis.scripting.xmltags.MixedSqlNode.lambda$apply$0(MixedSqlNode.java:32)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.apache.ibatis.scripting.xmltags.MixedSqlNode.apply(MixedSqlNode.java:32)
+	at org.apache.ibatis.scripting.xmltags.TrimSqlNode.apply(TrimSqlNode.java:58)
+	at org.apache.ibatis.scripting.xmltags.MixedSqlNode.lambda$apply$0(MixedSqlNode.java:32)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.apache.ibatis.scripting.xmltags.MixedSqlNode.apply(MixedSqlNode.java:32)
+	at org.apache.ibatis.scripting.xmltags.DynamicSqlSource.getBoundSql(DynamicSqlSource.java:39)
+	at org.apache.ibatis.mapping.MappedStatement.getBoundSql(MappedStatement.java:320)
+	at org.apache.ibatis.executor.statement.BaseStatementHandler.<init>(BaseStatementHandler.java:65)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.<init>(PreparedStatementHandler.java:42)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.<init>(RoutingStatementHandler.java:47)
+	at org.apache.ibatis.session.Configuration.newStatementHandler(Configuration.java:726)
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:48)
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117)
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:61)
+	at jdk.proxy2/jdk.proxy2.$Proxy87.update(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:333)
+	at jdk.proxy2/jdk.proxy2.$Proxy67.update(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.update(SqlSessionTemplate.java:234)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:67)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
+	at jdk.proxy2/jdk.proxy2.$Proxy75.updateById(Unknown Source)
+	at don.service.impl.EmpServiceImpl.update(EmpServiceImpl.java:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:380)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728)
+	at don.service.impl.EmpServiceImpl$$SpringCGLIB$$0.update(<generated>)
+	at don.controller.EmpController.update(EmpController.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPut(FrameworkServlet.java:925)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:593)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-07-23 22:08:41.879 [main] INFO  don.TliasManagerApplication - Starting TliasManagerApplication using Java 23.0.2 with PID 20648 (C:\Users\A\IdeaProjects\WEB\TliasManager\target\classes started by A in C:\Users\A\IdeaProjects\WEB)
+2025-07-23 22:08:41.881 [main] DEBUG don.TliasManagerApplication - Running with Spring Boot v3.4.7, Spring v6.2.8
+2025-07-23 22:08:41.881 [main] INFO  don.TliasManagerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-23 22:08:43.352 [main] INFO  don.TliasManagerApplication - Started TliasManagerApplication in 1.845 seconds (process running for 2.878)
+2025-07-23 22:08:51.144 [http-nio-8080-exec-1] INFO  don.controller.EmpController - 修改员工：Emp(id=54, username=New, password=null, name=新增测试, gender=1, phone=null, job=1, salary=null, image=https://java-web-tlias-bucket.oss-cn-beijing.aliyuncs.com/2025/07/1753275884305-4209.jpg, entrydate=2025-07-02, deptId=1, createTime=2025-07-23T21:04:50, updateTime=2025-07-23T22:01:14, deptName=null, emprList=[])
+2025-07-23 22:08:51.153 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.update]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 22:08:51.459 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@1786348430 wrapping com.mysql.cj.jdbc.ConnectionImpl@41018f1d] for JDBC transaction
+2025-07-23 22:08:51.462 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@1786348430 wrapping com.mysql.cj.jdbc.ConnectionImpl@41018f1d] to manual commit
+2025-07-23 22:08:51.489 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction rollback
+2025-07-23 22:08:51.489 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Rolling back JDBC transaction on Connection [HikariProxyConnection@1786348430 wrapping com.mysql.cj.jdbc.ConnectionImpl@41018f1d]
+2025-07-23 22:08:51.490 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@1786348430 wrapping com.mysql.cj.jdbc.ConnectionImpl@41018f1d] after transaction
+2025-07-23 22:08:51.498 [http-nio-8080-exec-1] ERROR o.a.c.c.C.[.[.[.[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.mybatis.spring.MyBatisSystemException: 
+### Error updating database.  Cause: org.apache.ibatis.reflection.ReflectionException: There is no getter for property named 'entryDate' in 'class don.pojo.Emp'
+### The error may exist in don/mapper/EmpMapper.xml
+### The error may involve don.mapper.EmpMapper.updateById
+### The error occurred while executing an update
+### Cause: org.apache.ibatis.reflection.ReflectionException: There is no getter for property named 'entryDate' in 'class don.pojo.Emp'] with root cause
+org.apache.ibatis.reflection.ReflectionException: There is no getter for property named 'entryDate' in 'class don.pojo.Emp'
+	at org.apache.ibatis.reflection.Reflector.getGetInvoker(Reflector.java:385)
+	at org.apache.ibatis.reflection.MetaClass.getGetInvoker(MetaClass.java:160)
+	at org.apache.ibatis.reflection.wrapper.BeanWrapper.getBeanProperty(BeanWrapper.java:156)
+	at org.apache.ibatis.reflection.wrapper.BeanWrapper.get(BeanWrapper.java:50)
+	at org.apache.ibatis.reflection.MetaObject.getValue(MetaObject.java:115)
+	at org.apache.ibatis.scripting.xmltags.DynamicContext$ContextMap.get(DynamicContext.java:102)
+	at org.apache.ibatis.scripting.xmltags.DynamicContext$ContextAccessor.getProperty(DynamicContext.java:112)
+	at org.apache.ibatis.ognl.OgnlRuntime.getProperty(OgnlRuntime.java:2352)
+	at org.apache.ibatis.ognl.ASTProperty.getValueBody(ASTProperty.java:95)
+	at org.apache.ibatis.ognl.SimpleNode.evaluateGetValueBody(SimpleNode.java:171)
+	at org.apache.ibatis.ognl.SimpleNode.getValue(SimpleNode.java:206)
+	at org.apache.ibatis.ognl.ASTNotEq.getValueBody(ASTNotEq.java:34)
+	at org.apache.ibatis.ognl.SimpleNode.evaluateGetValueBody(SimpleNode.java:171)
+	at org.apache.ibatis.ognl.SimpleNode.getValue(SimpleNode.java:206)
+	at org.apache.ibatis.ognl.Ognl.getValue(Ognl.java:408)
+	at org.apache.ibatis.ognl.Ognl.getValue(Ognl.java:383)
+	at org.apache.ibatis.scripting.xmltags.OgnlCache.getValue(OgnlCache.java:47)
+	at org.apache.ibatis.scripting.xmltags.ExpressionEvaluator.evaluateBoolean(ExpressionEvaluator.java:32)
+	at org.apache.ibatis.scripting.xmltags.IfSqlNode.apply(IfSqlNode.java:34)
+	at org.apache.ibatis.scripting.xmltags.MixedSqlNode.lambda$apply$0(MixedSqlNode.java:32)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.apache.ibatis.scripting.xmltags.MixedSqlNode.apply(MixedSqlNode.java:32)
+	at org.apache.ibatis.scripting.xmltags.TrimSqlNode.apply(TrimSqlNode.java:58)
+	at org.apache.ibatis.scripting.xmltags.MixedSqlNode.lambda$apply$0(MixedSqlNode.java:32)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.apache.ibatis.scripting.xmltags.MixedSqlNode.apply(MixedSqlNode.java:32)
+	at org.apache.ibatis.scripting.xmltags.DynamicSqlSource.getBoundSql(DynamicSqlSource.java:39)
+	at org.apache.ibatis.mapping.MappedStatement.getBoundSql(MappedStatement.java:320)
+	at org.apache.ibatis.executor.statement.BaseStatementHandler.<init>(BaseStatementHandler.java:65)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.<init>(PreparedStatementHandler.java:42)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.<init>(RoutingStatementHandler.java:47)
+	at org.apache.ibatis.session.Configuration.newStatementHandler(Configuration.java:726)
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:48)
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117)
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:61)
+	at jdk.proxy2/jdk.proxy2.$Proxy88.update(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:333)
+	at jdk.proxy2/jdk.proxy2.$Proxy67.update(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.update(SqlSessionTemplate.java:234)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:67)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
+	at jdk.proxy2/jdk.proxy2.$Proxy75.updateById(Unknown Source)
+	at don.service.impl.EmpServiceImpl.update(EmpServiceImpl.java:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:380)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728)
+	at don.service.impl.EmpServiceImpl$$SpringCGLIB$$0.update(<generated>)
+	at don.controller.EmpController.update(EmpController.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPut(FrameworkServlet.java:925)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:593)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-07-23 22:09:10.868 [main] INFO  don.TliasManagerApplication - Starting TliasManagerApplication using Java 23.0.2 with PID 59400 (C:\Users\A\IdeaProjects\WEB\TliasManager\target\classes started by A in C:\Users\A\IdeaProjects\WEB)
+2025-07-23 22:09:10.869 [main] DEBUG don.TliasManagerApplication - Running with Spring Boot v3.4.7, Spring v6.2.8
+2025-07-23 22:09:10.870 [main] INFO  don.TliasManagerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-23 22:09:12.285 [main] INFO  don.TliasManagerApplication - Started TliasManagerApplication in 1.781 seconds (process running for 2.65)
+2025-07-23 22:09:17.543 [http-nio-8080-exec-1] INFO  don.controller.EmpController - 修改员工：Emp(id=54, username=New, password=null, name=新增测试, gender=1, phone=null, job=1, salary=null, image=https://java-web-tlias-bucket.oss-cn-beijing.aliyuncs.com/2025/07/1753275884305-4209.jpg, entrydate=2025-07-03, deptId=1, createTime=2025-07-23T21:04:50, updateTime=2025-07-23T22:01:14, deptName=null, emprList=[])
+2025-07-23 22:09:17.551 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.update]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 22:09:17.857 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@190030855 wrapping com.mysql.cj.jdbc.ConnectionImpl@1214773] for JDBC transaction
+2025-07-23 22:09:17.859 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@190030855 wrapping com.mysql.cj.jdbc.ConnectionImpl@1214773] to manual commit
+2025-07-23 22:09:18.394 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction rollback
+2025-07-23 22:09:18.395 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Rolling back JDBC transaction on Connection [HikariProxyConnection@190030855 wrapping com.mysql.cj.jdbc.ConnectionImpl@1214773]
+2025-07-23 22:09:18.396 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@190030855 wrapping com.mysql.cj.jdbc.ConnectionImpl@1214773] after transaction
+2025-07-23 22:09:18.401 [http-nio-8080-exec-1] ERROR o.a.c.c.C.[.[.[.[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.jdbc.BadSqlGrammarException: 
+### Error updating database.  Cause: java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'where id = 54' at line 12
+### The error may exist in don/mapper/EmpMapper.xml
+### The error may involve defaultParameterMap
+### The error occurred while setting parameters
+### SQL: update emp          SET username = ?,                          name = ?,             gender = #[gender},                          job = ?,                          image = ?,             entry_date = ?,             dept_id = #[deptId}          where id = ?;
+### Cause: java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'where id = 54' at line 12
+; bad SQL grammar []] with root cause
+java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'where id = 54' at line 12
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:382)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58)
+	at jdk.proxy3/jdk.proxy3.$Proxy90.execute(Unknown Source)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.update(PreparedStatementHandler.java:48)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.update(RoutingStatementHandler.java:75)
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:50)
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117)
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:61)
+	at jdk.proxy2/jdk.proxy2.$Proxy88.update(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:333)
+	at jdk.proxy2/jdk.proxy2.$Proxy67.update(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.update(SqlSessionTemplate.java:234)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:67)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
+	at jdk.proxy2/jdk.proxy2.$Proxy75.updateById(Unknown Source)
+	at don.service.impl.EmpServiceImpl.update(EmpServiceImpl.java:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:380)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728)
+	at don.service.impl.EmpServiceImpl$$SpringCGLIB$$0.update(<generated>)
+	at don.controller.EmpController.update(EmpController.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPut(FrameworkServlet.java:925)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:593)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-07-23 22:10:11.196 [http-nio-8080-exec-4] INFO  don.controller.EmpController - 修改员工：Emp(id=54, username=New, password=null, name=新增测试, gender=1, phone=null, job=1, salary=null, image=https://java-web-tlias-bucket.oss-cn-beijing.aliyuncs.com/2025/07/1753275884305-4209.jpg, entrydate=2025-07-03, deptId=1, createTime=2025-07-23T21:04:50, updateTime=2025-07-23T22:01:14, deptName=null, emprList=[])
+2025-07-23 22:10:11.196 [http-nio-8080-exec-4] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.update]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 22:10:11.197 [http-nio-8080-exec-4] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@1182324875 wrapping com.mysql.cj.jdbc.ConnectionImpl@1214773] for JDBC transaction
+2025-07-23 22:10:11.197 [http-nio-8080-exec-4] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@1182324875 wrapping com.mysql.cj.jdbc.ConnectionImpl@1214773] to manual commit
+2025-07-23 22:10:11.201 [http-nio-8080-exec-4] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction rollback
+2025-07-23 22:10:11.201 [http-nio-8080-exec-4] DEBUG o.s.j.support.JdbcTransactionManager - Rolling back JDBC transaction on Connection [HikariProxyConnection@1182324875 wrapping com.mysql.cj.jdbc.ConnectionImpl@1214773]
+2025-07-23 22:10:11.201 [http-nio-8080-exec-4] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@1182324875 wrapping com.mysql.cj.jdbc.ConnectionImpl@1214773] after transaction
+2025-07-23 22:10:11.203 [http-nio-8080-exec-4] ERROR o.a.c.c.C.[.[.[.[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.jdbc.BadSqlGrammarException: 
+### Error updating database.  Cause: java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'where id = 54' at line 12
+### The error may exist in don/mapper/EmpMapper.xml
+### The error may involve defaultParameterMap
+### The error occurred while setting parameters
+### SQL: update emp          SET username = ?,                          name = ?,             gender = #[gender},                          job = ?,                          image = ?,             entry_date = ?,             dept_id = #[deptId}          where id = ?;
+### Cause: java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'where id = 54' at line 12
+; bad SQL grammar []] with root cause
+java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'where id = 54' at line 12
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:382)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58)
+	at jdk.proxy3/jdk.proxy3.$Proxy90.execute(Unknown Source)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.update(PreparedStatementHandler.java:48)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.update(RoutingStatementHandler.java:75)
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:50)
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117)
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:61)
+	at jdk.proxy2/jdk.proxy2.$Proxy88.update(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:333)
+	at jdk.proxy2/jdk.proxy2.$Proxy67.update(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.update(SqlSessionTemplate.java:234)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:67)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
+	at jdk.proxy2/jdk.proxy2.$Proxy75.updateById(Unknown Source)
+	at don.service.impl.EmpServiceImpl.update(EmpServiceImpl.java:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:380)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728)
+	at don.service.impl.EmpServiceImpl$$SpringCGLIB$$0.update(<generated>)
+	at don.controller.EmpController.update(EmpController.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPut(FrameworkServlet.java:925)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:593)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-07-23 22:10:17.173 [http-nio-8080-exec-6] INFO  don.controller.EmpController - 根据ID查询员工信息：54
+2025-07-23 22:10:29.857 [http-nio-8080-exec-2] INFO  don.controller.EmpController - 修改员工：Emp(id=54, username=New, password=null, name=新增测试, gender=1, phone=null, job=1, salary=null, image=https://java-web-tlias-bucket.oss-cn-beijing.aliyuncs.com/2025/07/1753275884305-4209.jpg, entrydate=2025-07-10, deptId=1, createTime=2025-07-23T21:04:50, updateTime=2025-07-23T22:01:14, deptName=null, emprList=[])
+2025-07-23 22:10:29.857 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.update]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 22:10:29.858 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@205556597 wrapping com.mysql.cj.jdbc.ConnectionImpl@1214773] for JDBC transaction
+2025-07-23 22:10:29.858 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@205556597 wrapping com.mysql.cj.jdbc.ConnectionImpl@1214773] to manual commit
+2025-07-23 22:10:29.863 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction rollback
+2025-07-23 22:10:29.864 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Rolling back JDBC transaction on Connection [HikariProxyConnection@205556597 wrapping com.mysql.cj.jdbc.ConnectionImpl@1214773]
+2025-07-23 22:10:29.865 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@205556597 wrapping com.mysql.cj.jdbc.ConnectionImpl@1214773] after transaction
+2025-07-23 22:10:29.865 [http-nio-8080-exec-2] ERROR o.a.c.c.C.[.[.[.[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.jdbc.BadSqlGrammarException: 
+### Error updating database.  Cause: java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'where id = 54' at line 12
+### The error may exist in don/mapper/EmpMapper.xml
+### The error may involve defaultParameterMap
+### The error occurred while setting parameters
+### SQL: update emp          SET username = ?,                          name = ?,             gender = #[gender},                          job = ?,                          image = ?,             entry_date = ?,             dept_id = #[deptId}          where id = ?;
+### Cause: java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'where id = 54' at line 12
+; bad SQL grammar []] with root cause
+java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'where id = 54' at line 12
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:382)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58)
+	at jdk.proxy3/jdk.proxy3.$Proxy90.execute(Unknown Source)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.update(PreparedStatementHandler.java:48)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.update(RoutingStatementHandler.java:75)
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:50)
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117)
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:61)
+	at jdk.proxy2/jdk.proxy2.$Proxy88.update(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:333)
+	at jdk.proxy2/jdk.proxy2.$Proxy67.update(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.update(SqlSessionTemplate.java:234)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:67)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
+	at jdk.proxy2/jdk.proxy2.$Proxy75.updateById(Unknown Source)
+	at don.service.impl.EmpServiceImpl.update(EmpServiceImpl.java:89)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:380)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728)
+	at don.service.impl.EmpServiceImpl$$SpringCGLIB$$0.update(<generated>)
+	at don.controller.EmpController.update(EmpController.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPut(FrameworkServlet.java:925)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:593)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-07-23 22:12:32.522 [main] INFO  don.TliasManagerApplication - Starting TliasManagerApplication using Java 23.0.2 with PID 73192 (C:\Users\A\IdeaProjects\WEB\TliasManager\target\classes started by A in C:\Users\A\IdeaProjects\WEB)
+2025-07-23 22:12:32.523 [main] DEBUG don.TliasManagerApplication - Running with Spring Boot v3.4.7, Spring v6.2.8
+2025-07-23 22:12:32.524 [main] INFO  don.TliasManagerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-23 22:12:34.072 [main] INFO  don.TliasManagerApplication - Started TliasManagerApplication in 1.926 seconds (process running for 3.068)
+2025-07-23 22:12:38.764 [http-nio-8080-exec-1] INFO  don.controller.EmpController - 修改员工：Emp(id=54, username=New, password=null, name=新增测试, gender=1, phone=null, job=1, salary=null, image=https://java-web-tlias-bucket.oss-cn-beijing.aliyuncs.com/2025/07/1753275884305-4209.jpg, entrydate=2025-07-10, deptId=1, createTime=2025-07-23T21:04:50, updateTime=2025-07-23T22:01:14, deptName=null, emprList=[])
+2025-07-23 22:12:38.772 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.update]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 22:12:39.138 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@1503882725 wrapping com.mysql.cj.jdbc.ConnectionImpl@58d2a091] for JDBC transaction
+2025-07-23 22:12:39.141 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@1503882725 wrapping com.mysql.cj.jdbc.ConnectionImpl@58d2a091] to manual commit
+2025-07-23 22:12:39.211 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 22:12:39.212 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@1503882725 wrapping com.mysql.cj.jdbc.ConnectionImpl@58d2a091]
+2025-07-23 22:12:39.215 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@1503882725 wrapping com.mysql.cj.jdbc.ConnectionImpl@58d2a091] after transaction
+2025-07-23 22:12:39.277 [http-nio-8080-exec-4] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=1, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 22:12:42.168 [http-nio-8080-exec-3] INFO  don.controller.EmpController - 根据ID查询员工信息：54
+2025-07-23 22:12:47.065 [http-nio-8080-exec-2] INFO  don.controller.EmpController - 修改员工：Emp(id=54, username=New, password=null, name=新增测试, gender=1, phone=null, job=1, salary=null, image=https://java-web-tlias-bucket.oss-cn-beijing.aliyuncs.com/2025/07/1753275884305-4209.jpg, entrydate=2025-07-02, deptId=1, createTime=2025-07-23T21:04:50, updateTime=2025-07-23T22:01:14, deptName=null, emprList=[])
+2025-07-23 22:12:47.065 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.update]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 22:12:47.065 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@1868674658 wrapping com.mysql.cj.jdbc.ConnectionImpl@58d2a091] for JDBC transaction
+2025-07-23 22:12:47.066 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@1868674658 wrapping com.mysql.cj.jdbc.ConnectionImpl@58d2a091] to manual commit
+2025-07-23 22:12:47.074 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 22:12:47.074 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@1868674658 wrapping com.mysql.cj.jdbc.ConnectionImpl@58d2a091]
+2025-07-23 22:12:47.076 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@1868674658 wrapping com.mysql.cj.jdbc.ConnectionImpl@58d2a091] after transaction
+2025-07-23 22:12:47.149 [http-nio-8080-exec-5] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=1, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 23:30:00.947 [main] INFO  don.TliasManagerApplication - Starting TliasManagerApplication using Java 23.0.2 with PID 71556 (C:\Users\A\IdeaProjects\WEB\TliasManager\target\classes started by A in C:\Users\A\IdeaProjects\WEB)
+2025-07-23 23:30:00.947 [main] DEBUG don.TliasManagerApplication - Running with Spring Boot v3.4.7, Spring v6.2.8
+2025-07-23 23:30:00.948 [main] INFO  don.TliasManagerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-23 23:30:03.074 [main] INFO  don.TliasManagerApplication - Started TliasManagerApplication in 2.592 seconds (process running for 3.554)
+2025-07-23 23:31:28.032 [main] INFO  don.TliasManagerApplication - Starting TliasManagerApplication using Java 23.0.2 with PID 75260 (C:\Users\A\IdeaProjects\WEB\TliasManager\target\classes started by A in C:\Users\A\IdeaProjects\WEB)
+2025-07-23 23:31:28.033 [main] DEBUG don.TliasManagerApplication - Running with Spring Boot v3.4.7, Spring v6.2.8
+2025-07-23 23:31:28.034 [main] INFO  don.TliasManagerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-23 23:31:29.302 [main] INFO  don.TliasManagerApplication - Started TliasManagerApplication in 1.651 seconds (process running for 2.351)
+2025-07-23 23:31:43.592 [http-nio-8080-exec-1] INFO  don.controller.EmpController - 新增员工：Emp(id=null, username=李三七, password=null, name=李三七, gender=1, phone=null, job=1, salary=null, image=, entrydate=2025-07-06, deptId=null, createTime=null, updateTime=null, deptName=null, emprList=null)
+2025-07-23 23:31:43.602 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.save]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 23:31:43.960 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@1070900633 wrapping com.mysql.cj.jdbc.ConnectionImpl@2109a395] for JDBC transaction
+2025-07-23 23:31:43.969 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@1070900633 wrapping com.mysql.cj.jdbc.ConnectionImpl@2109a395] to manual commit
+2025-07-23 23:31:44.032 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Suspending current transaction, creating new transaction with name [don.service.impl.EmpLogServiceImpl.insertLog]
+2025-07-23 23:31:44.048 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@617267319 wrapping com.mysql.cj.jdbc.ConnectionImpl@4b76af45] for JDBC transaction
+2025-07-23 23:31:44.048 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@617267319 wrapping com.mysql.cj.jdbc.ConnectionImpl@4b76af45] to manual commit
+2025-07-23 23:31:44.053 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 23:31:44.053 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@617267319 wrapping com.mysql.cj.jdbc.ConnectionImpl@4b76af45]
+2025-07-23 23:31:44.057 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@617267319 wrapping com.mysql.cj.jdbc.ConnectionImpl@4b76af45] after transaction
+2025-07-23 23:31:44.059 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Resuming suspended transaction after completion of inner transaction
+2025-07-23 23:31:44.060 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 23:31:44.060 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@1070900633 wrapping com.mysql.cj.jdbc.ConnectionImpl@2109a395]
+2025-07-23 23:31:44.061 [http-nio-8080-exec-1] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@1070900633 wrapping com.mysql.cj.jdbc.ConnectionImpl@2109a395] after transaction
+2025-07-23 23:31:44.117 [http-nio-8080-exec-3] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=1, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 23:31:47.425 [http-nio-8080-exec-2] INFO  don.controller.EmpController - 删除员工：[58]
+2025-07-23 23:31:47.425 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.delete]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 23:31:47.426 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@1417170517 wrapping com.mysql.cj.jdbc.ConnectionImpl@2109a395] for JDBC transaction
+2025-07-23 23:31:47.426 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@1417170517 wrapping com.mysql.cj.jdbc.ConnectionImpl@2109a395] to manual commit
+2025-07-23 23:31:47.728 [http-nio-8080-exec-2] ERROR don.service.impl.EmpServiceImpl - 图片/文件可能不存在
+2025-07-23 23:31:47.741 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 23:31:47.741 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@1417170517 wrapping com.mysql.cj.jdbc.ConnectionImpl@2109a395]
+2025-07-23 23:31:47.743 [http-nio-8080-exec-2] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@1417170517 wrapping com.mysql.cj.jdbc.ConnectionImpl@2109a395] after transaction
+2025-07-23 23:31:47.748 [http-nio-8080-exec-10] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=1, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 23:44:00.857 [main] INFO  don.TliasManagerApplication - Starting TliasManagerApplication using Java 23.0.2 with PID 71900 (C:\Users\A\IdeaProjects\WEB\TliasManager\target\classes started by A in C:\Users\A\IdeaProjects\WEB)
+2025-07-23 23:44:00.858 [main] DEBUG don.TliasManagerApplication - Running with Spring Boot v3.4.7, Spring v6.2.8
+2025-07-23 23:44:00.858 [main] INFO  don.TliasManagerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-23 23:44:02.400 [main] INFO  don.TliasManagerApplication - Started TliasManagerApplication in 1.899 seconds (process running for 3.057)
+2025-07-23 23:44:03.215 [http-nio-8080-exec-2] INFO  don.controller.DeptController - 查询部门数据
+2025-07-23 23:44:03.234 [http-nio-8080-exec-1] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=1, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 23:44:16.917 [http-nio-8080-exec-3] INFO  don.controller.EmpController - 新增员工：Emp(id=null, username=li, password=null, name=li, gender=1, phone=null, job=1, salary=null, image=, entrydate=2025-07-20, deptId=5, createTime=null, updateTime=null, deptName=null, emprList=null)
+2025-07-23 23:44:16.924 [http-nio-8080-exec-3] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.save]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 23:44:16.925 [http-nio-8080-exec-3] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@754552385 wrapping com.mysql.cj.jdbc.ConnectionImpl@2aae23be] for JDBC transaction
+2025-07-23 23:44:16.926 [http-nio-8080-exec-3] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@754552385 wrapping com.mysql.cj.jdbc.ConnectionImpl@2aae23be] to manual commit
+2025-07-23 23:44:16.938 [http-nio-8080-exec-3] DEBUG o.s.j.support.JdbcTransactionManager - Suspending current transaction, creating new transaction with name [don.service.impl.EmpLogServiceImpl.insertLog]
+2025-07-23 23:44:16.939 [http-nio-8080-exec-3] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@1796027241 wrapping com.mysql.cj.jdbc.ConnectionImpl@2abcd39b] for JDBC transaction
+2025-07-23 23:44:16.939 [http-nio-8080-exec-3] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@1796027241 wrapping com.mysql.cj.jdbc.ConnectionImpl@2abcd39b] to manual commit
+2025-07-23 23:44:16.944 [http-nio-8080-exec-3] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 23:44:16.944 [http-nio-8080-exec-3] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@1796027241 wrapping com.mysql.cj.jdbc.ConnectionImpl@2abcd39b]
+2025-07-23 23:44:16.947 [http-nio-8080-exec-3] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@1796027241 wrapping com.mysql.cj.jdbc.ConnectionImpl@2abcd39b] after transaction
+2025-07-23 23:44:16.947 [http-nio-8080-exec-3] DEBUG o.s.j.support.JdbcTransactionManager - Resuming suspended transaction after completion of inner transaction
+2025-07-23 23:44:16.948 [http-nio-8080-exec-3] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 23:44:16.948 [http-nio-8080-exec-3] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@754552385 wrapping com.mysql.cj.jdbc.ConnectionImpl@2aae23be]
+2025-07-23 23:44:16.950 [http-nio-8080-exec-3] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@754552385 wrapping com.mysql.cj.jdbc.ConnectionImpl@2aae23be] after transaction
+2025-07-23 23:44:16.980 [http-nio-8080-exec-4] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=1, pagesize=5, name=, gender=null, begin=null, end=null)
+2025-07-23 23:44:29.578 [http-nio-8080-exec-5] INFO  don.controller.EmpController - 新增员工：Emp(id=null, username=li, password=null, name=li, gender=1, phone=null, job=2, salary=null, image=, entrydate=2025-07-27, deptId=6, createTime=null, updateTime=null, deptName=null, emprList=null)
+2025-07-23 23:44:29.579 [http-nio-8080-exec-5] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.save]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 23:44:29.579 [http-nio-8080-exec-5] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@656193836 wrapping com.mysql.cj.jdbc.ConnectionImpl@2aae23be] for JDBC transaction
+2025-07-23 23:44:29.579 [http-nio-8080-exec-5] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@656193836 wrapping com.mysql.cj.jdbc.ConnectionImpl@2aae23be] to manual commit
+2025-07-23 23:44:30.031 [http-nio-8080-exec-5] DEBUG o.s.j.support.JdbcTransactionManager - Suspending current transaction, creating new transaction with name [don.service.impl.EmpLogServiceImpl.insertLog]
+2025-07-23 23:44:30.032 [http-nio-8080-exec-5] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@1061107559 wrapping com.mysql.cj.jdbc.ConnectionImpl@2abcd39b] for JDBC transaction
+2025-07-23 23:44:30.032 [http-nio-8080-exec-5] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@1061107559 wrapping com.mysql.cj.jdbc.ConnectionImpl@2abcd39b] to manual commit
+2025-07-23 23:44:30.034 [http-nio-8080-exec-5] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 23:44:30.034 [http-nio-8080-exec-5] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@1061107559 wrapping com.mysql.cj.jdbc.ConnectionImpl@2abcd39b]
+2025-07-23 23:44:30.035 [http-nio-8080-exec-5] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@1061107559 wrapping com.mysql.cj.jdbc.ConnectionImpl@2abcd39b] after transaction
+2025-07-23 23:44:30.036 [http-nio-8080-exec-5] DEBUG o.s.j.support.JdbcTransactionManager - Resuming suspended transaction after completion of inner transaction
+2025-07-23 23:44:30.036 [http-nio-8080-exec-5] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction rollback
+2025-07-23 23:44:30.036 [http-nio-8080-exec-5] DEBUG o.s.j.support.JdbcTransactionManager - Rolling back JDBC transaction on Connection [HikariProxyConnection@656193836 wrapping com.mysql.cj.jdbc.ConnectionImpl@2aae23be]
+2025-07-23 23:44:30.038 [http-nio-8080-exec-5] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@656193836 wrapping com.mysql.cj.jdbc.ConnectionImpl@2aae23be] after transaction
+2025-07-23 23:44:30.040 [http-nio-8080-exec-5] ERROR d.exception.GlobalExceptionHandler - 程序出错啦~
+org.springframework.dao.DuplicateKeyException: 
+### Error updating database.  Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry 'li' for key 'emp.username'
+### The error may exist in don/mapper/EmpMapper.xml
+### The error may involve defaultParameterMap
+### The error occurred while setting parameters
+### SQL: insert into emp(username, password, name, gender, phone, job, salary, image, entry_date, create_time, update_time, dept_id)         values (?,?,?,?,?,?,?,?,?,?,?,?)
+### Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry 'li' for key 'emp.username'
+; Duplicate entry 'li' for key 'emp.username'
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:254)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:107)
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:93)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:347)
+	at jdk.proxy2/jdk.proxy2.$Proxy69.insert(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.insert(SqlSessionTemplate.java:224)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:62)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
+	at jdk.proxy2/jdk.proxy2.$Proxy77.insert(Unknown Source)
+	at don.service.impl.EmpServiceImpl.save(EmpServiceImpl.java:49)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:380)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728)
+	at don.service.impl.EmpServiceImpl$$SpringCGLIB$$0.save(<generated>)
+	at don.controller.EmpController.save(EmpController.java:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry 'li' for key 'emp.username'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:382)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58)
+	at jdk.proxy3/jdk.proxy3.$Proxy91.execute(Unknown Source)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.update(PreparedStatementHandler.java:48)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.update(RoutingStatementHandler.java:75)
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:50)
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117)
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:61)
+	at jdk.proxy2/jdk.proxy2.$Proxy88.update(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.insert(DefaultSqlSession.java:184)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:333)
+	... 66 common frames omitted
+2025-07-23 23:44:36.341 [http-nio-8080-exec-6] INFO  don.controller.EmpController - 删除员工：[59]
+2025-07-23 23:44:36.342 [http-nio-8080-exec-6] DEBUG o.s.j.support.JdbcTransactionManager - Creating new transaction with name [don.service.impl.EmpServiceImpl.delete]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,-java.lang.Exception
+2025-07-23 23:44:36.342 [http-nio-8080-exec-6] DEBUG o.s.j.support.JdbcTransactionManager - Acquired Connection [HikariProxyConnection@2012621909 wrapping com.mysql.cj.jdbc.ConnectionImpl@2aae23be] for JDBC transaction
+2025-07-23 23:44:36.342 [http-nio-8080-exec-6] DEBUG o.s.j.support.JdbcTransactionManager - Switching JDBC Connection [HikariProxyConnection@2012621909 wrapping com.mysql.cj.jdbc.ConnectionImpl@2aae23be] to manual commit
+2025-07-23 23:44:36.502 [http-nio-8080-exec-6] ERROR don.service.impl.EmpServiceImpl - 图片/文件可能不存在
+2025-07-23 23:44:36.520 [http-nio-8080-exec-6] DEBUG o.s.j.support.JdbcTransactionManager - Initiating transaction commit
+2025-07-23 23:44:36.520 [http-nio-8080-exec-6] DEBUG o.s.j.support.JdbcTransactionManager - Committing JDBC transaction on Connection [HikariProxyConnection@2012621909 wrapping com.mysql.cj.jdbc.ConnectionImpl@2aae23be]
+2025-07-23 23:44:36.521 [http-nio-8080-exec-6] DEBUG o.s.j.support.JdbcTransactionManager - Releasing JDBC Connection [HikariProxyConnection@2012621909 wrapping com.mysql.cj.jdbc.ConnectionImpl@2aae23be] after transaction
+2025-07-23 23:44:36.528 [http-nio-8080-exec-7] INFO  don.controller.EmpController - 条件分页查询：EmpQueryParam(page=1, pagesize=5, name=, gender=null, begin=null, end=null)

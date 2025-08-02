@@ -1,0 +1,32 @@
+spring:
+  #数据库连接
+  application:
+    name: TliasManger
+  datasource:
+    url: jdbc:mysql://localhost:3306/tlias
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: 123456
+  #文件大小
+  servlet:
+    multipart:
+      max-request-size: 100MB
+      max-file-size: 10MB
+#语句输出：stdout
+mybatis:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    map-underscore-to-camel-case: true
+
+  # mapper-locations:
+#单独定义事务日志输出等级
+logging:
+  level:
+    org.springframework.jdbc.support.JdbcTransactionManager: debug
+
+#阿里云OSS
+aliyun:
+  oss:
+    endpoint: "https://oss-cn-beijing.aliyuncs.com"
+    bucketName: "java-web-tlias-bucket"
+    region: "cn-beijing"

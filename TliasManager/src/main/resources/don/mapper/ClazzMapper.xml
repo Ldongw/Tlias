@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="don.mapper.ClazzMapper">
+    <update id="update">
+        update clazz
+        <set>
+            name = #{name},
+            room = #{room},
+            begin_date = #{beginDate},
+            end_date = #{endDate},
+            master_id = #{masterId},
+            <if test="subject != null">
+                subject = #{subject}
+            </if>
+        </set>
+    </update>
+
+    <!--    注：< 号在xml为特殊字符，需采用转义字符&lt;-->
+    <select id="page" resultType="don.pojo.Clazz">
+        select c.id, c.name, room, begin_date, end_date, master_id, e.name masterName, c.create_time, c.update_time,
+               (case
+                   when c.update_time &lt; c.begin_date then '未开班'
+                   when c.update_time between c.begin_date and c.end_date then '已开班'
+                   when c.update_time > c.end_date then '已结课'
+                   else '' end
+                   )status,subject
+        from clazz c left join emp e on c.master_id = e.id
+                 <where>
+                     <if test="name != null and name != ''">
+                         c.name like concat('%',#{name},'%')
+                     </if>
+                     <if test="begin != null and end != null">
+                         and end_date between #{begin} and #{end}
+                     </if>
+                 </where>
+                 order by update_time desc
+    </select>
+    <select id="select" resultType="don.pojo.Clazz">
+        select * from clazz where id = #{id} order by update_time desc
+    </select>
+    <delete id="delete">
+        delete from clazz where id = #{id}
+    </delete>
+    <insert id="insert">
+        insert into clazz(name, room, begin_date, end_date, master_id, create_time, update_time,subject)
+        value (#{name}, #{room},#{beginDate},#{endDate},#{masterId},#{createTime},#{updateTime},#{subject})
+    </insert>
+
+</mapper>
